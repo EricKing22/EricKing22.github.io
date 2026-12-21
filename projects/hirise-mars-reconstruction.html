@@ -1,99 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HiRISE NASA Mars Reconstruction | Songyang Ding</title>
+  <title>HiPredict | Songyang Ding</title>
   <link rel="shortcut icon" href="../assets/images/my-avatar.png" type="image/x-icon">
-  <link rel="stylesheet" href="../assets/css/style.css">
-  <style>
-    .project-page {
-      max-width: 980px;
-      margin: 24px auto 80px;
-      padding: 0 12px;
-    }
-
-    .project-shell {
-      display: block;
-      padding: 28px;
-    }
-
-    .project-meta {
-      margin: 14px 0 24px;
-      color: var(--vegas-gold);
-      font-size: var(--fs-6);
-    }
-
-    .project-section {
-      margin-bottom: 24px;
-    }
-
-    .project-section p {
-      color: var(--light-gray);
-      font-size: var(--fs-6);
-      font-weight: var(--fw-300);
-      line-height: 1.7;
-    }
-
-    .project-back {
-      display: inline-block;
-      margin-bottom: 18px;
-      color: var(--orange-yellow-crayola);
-      font-size: var(--fs-6);
-      font-weight: var(--fw-500);
-    }
-
-    .project-placeholder {
-      border: 1px dashed var(--jet);
-      border-radius: 12px;
-      padding: 18px;
-      color: var(--light-gray-70);
-      font-size: var(--fs-6);
-    }
-  </style>
+  <link rel="stylesheet" href="../assets/css/style.css?v=roborookie">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
 </head>
-
 <body>
-  <main class="project-page">
-    <article class="project-shell active">
-      <a class="project-back" href="../index.html">← Back to homepage</a>
+  <main class="study-page">
+    <div class="study-topbar">
+      <a class="study-back" href="../index.html" data-zh="← 返回主页">← Back to homepage</a>
+      <div class="study-lang">
+        <button type="button" data-lang="en" class="active">EN</button>
+        <button type="button" data-lang="zh">中文</button>
+      </div>
+    </div>
 
-      <header>
-        <h1 class="h2 article-title">HiRISE NASA Mars Remote Sensing Cross-Modal Reconstruction</h1>
-        <p class="project-meta">Apr 2026 — Present · PyTorch / Flow Matching / U-Net / DDPM</p>
-      </header>
+    <article class="study-shell active">
+      <p class="study-eyebrow" data-zh="2026 年 4 月 — 6 月 · 已投稿 LPSC">Apr 2026 — Jun 2026 · Submitted to LPSC</p>
+      <h1 class="study-title" data-zh="HiPredict · 火星 HiRISE 影像的 RED4 通道重建">HiPredict · Reconstructing the missing HiRISE RED4 channel</h1>
+      <p class="study-lede" data-zh="NASA 火星勘测轨道飞行器上的 HiRISE 相机依靠多个探测器记录火星地表影像。RED4 探测器部分失效后，一些观测缺失了红光波段的一条影像。HiPredict 利用相机其他通道的观测，估算这部分缺失数据。">The HiRISE camera on NASA’s Mars Reconnaissance Orbiter uses several detectors to image the Martian surface. When the RED4 detector partially failed, some observations lost a strip of red-band imagery. HiPredict estimates the missing strip from the camera’s other channels.</p>
+      <div class="paper-links">
+        <a class="pomdp-cta" href="https://github.com/EricKing22/HiPredict" data-zh="在 GitHub 查看项目">View on GitHub</a>
+      </div>
 
-      <section class="project-section">
-        <h2 class="h3">Project Overview</h2>
-        <p>
-          Add your concise project summary here. You can describe the background, objective, and key innovation in 3–5 lines.
-        </p>
+      <section class="study-section">
+        <h2 data-zh="如何补全缺失的影像">Reconstructing the missing strip</h2>
+        <p data-zh="红外通道 IR10 和蓝绿通道 BG12 与 RED4 覆盖同一片地表，左右相邻的 RED3 和 RED5 则提供边缘处的红光亮度信息。结合这两类线索，模型可以估算缺失区域内每个像素的红光亮度。">The infrared (IR10) and blue-green (BG12) channels cover the same terrain as RED4. The adjacent RED3 and RED5 detectors record red-band brightness along its edges. Together these observations let a model estimate the missing red-band value at each pixel.</p>
       </section>
-
-      <section class="project-section">
-        <h2 class="h3">Technical Approach</h2>
-        <p>
-          Add your method details here: data pipeline, model architecture, training strategy, and evaluation setup.
-        </p>
-      </section>
-
-      <section class="project-section">
-        <h2 class="h3">Results & Impact</h2>
-        <p>
-          Add quantitative outcomes and practical value here (e.g., metrics, ablation insights, downstream impact).
-        </p>
-      </section>
-
-      <section class="project-section">
-        <h2 class="h3">Images / Figures Placeholder</h2>
-        <div class="project-placeholder">
-          Insert your figures, visualizations, and captions here.
-        </div>
+      <section class="study-section">
+        <h2 data-zh="我的工作">My work</h2>
+        <p data-zh="我使用 PyTorch 和 U-Net 训练图像重建模型，比较去噪扩散概率模型（DDPM）与流匹配方法，并分析不同梯度引导策略对重建结果的影响。">I trained U-Net models in PyTorch to reconstruct RED4 imagery. I compared denoising diffusion probabilistic models (DDPM) with flow matching and studied how different gradient guidance strategies affected the reconstructions.</p>
       </section>
     </article>
   </main>
-</body>
+  <script>
+    const texts = document.querySelectorAll('[data-zh]');
+    const buttons = document.querySelectorAll('[data-lang]');
+    texts.forEach(el => { el.dataset.en = el.textContent; });
 
+    function setLanguage(lang) {
+      const selected = lang === 'zh' ? 'zh' : 'en';
+      document.documentElement.lang = selected === 'zh' ? 'zh-CN' : 'en';
+      texts.forEach(el => { el.textContent = el.dataset[selected]; });
+      buttons.forEach(btn => btn.classList.toggle('active', btn.dataset.lang === selected));
+    }
+
+    buttons.forEach(btn => btn.addEventListener('click', () => {
+      setLanguage(btn.dataset.lang);
+      try { localStorage.setItem('homepage-lang', btn.dataset.lang); } catch {}
+    }));
+    try { setLanguage(localStorage.getItem('homepage-lang')); } catch {}
+  </script>
+</body>
 </html>

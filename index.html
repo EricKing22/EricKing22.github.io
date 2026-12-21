@@ -15,7 +15,7 @@
   <!--
     - custom css link
   -->
-  <link rel="stylesheet" href="./assets/css/style.css?v=portrait-square">
+  <link rel="stylesheet" href="./assets/css/style.css?v=roborookie">
 
   <!--
     - google font link
@@ -211,11 +211,7 @@
         <section class="about-text">
           <p data-i18n="about.p1">I am a research assistant at MINT, Shanghai Jiao Tong University. I graduated from Imperial College London with Distinction in the MSc in Applied Computational Science and Engineering.</p>
 
-          <p data-i18n="about.p2">
-            My recent work spans diffusion-based cross-modal reconstruction for NASA HiRISE imagery, tool-use grounding
-            optimization for Qwen models, and interpretable reasoning architectures for VQA. I'm especially interested in
-            robust model alignment, scalable training pipelines, and real-world AI deployment.
-          </p>
+          <p data-i18n="about.p2">I study how robots use past observations to track progress and decide when to stop searching. My earlier work includes reconstructing Mars imagery with HiPredict, improving tool use in Qwen, and studying visual reasoning. I’m also interested in model alignment, scalable training and real-world deployment.</p>
         </section>
 
 
@@ -223,6 +219,27 @@
           - service
         -->
 
+
+        <section class="pomdp-feature" id="roborookie">
+          <p class="study-eyebrow" data-i18n="robo.meta">Dec 2026 · arXiv preprint</p>
+          <h3 class="pomdp-feature__title" lang="en">RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks</h3>
+          <p class="paper-authors">Kai&nbsp;Ye, <strong>Songyang Ding</strong>, Hongru&nbsp;Zhang, Zewei&nbsp;Ye, Chengyang&nbsp;Dong, Kai&nbsp;Wang, Yanzhi&nbsp;Hua, Songyuan&nbsp;Wu, Jihai&nbsp;Xu, Jie&nbsp;Zhao, Bo&nbsp;Zhao</p>
+          <p class="pomdp-feature__body" data-i18n="robo.lede">A robot pulls two cans from a box of packing foam. How does it know whether a third is still buried? In five simulated household tasks, we test whether multimodal agents can find every hidden object and decide when to stop, even when there was nothing to find.</p>
+          <div class="paper-links">
+            <a class="pomdp-cta" href="https://arxiv.org/abs/2612.26252">arXiv:2612.26252</a>
+            <a class="pomdp-cta pomdp-cta--ghost" href="https://arxiv.org/pdf/2612.26252">PDF</a>
+            <a class="pomdp-cta pomdp-cta--ghost" href="https://github.com/Elvin-yk/RoboRookie" data-i18n="robo.code">GitHub</a>
+          </div>
+          <figure class="pomdp-figure">
+            <a href="./assets/images/roborookie-tasks.png">
+              <img src="./assets/images/roborookie-tasks.png" width="1030" height="355" alt="RoboRookie tasks before and after searching drawers, a tray, a parcel, a fruit basket and cat litter">
+            </a>
+            <figcaption>
+              <a href="https://arxiv.org/html/2612.26252v2#S1.F1">RoboRookie, Fig. 1</a> · Ye et al. (2026) ·
+              <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
+            </figcaption>
+          </figure>
+        </section>
 
 <!-- POMDP_ABOUT:START -->
 <section class="pomdp-feature" id="pomdp-bench">
@@ -299,11 +316,7 @@
               <div class="service-content-box">
                 <h4 class="h4 service-item-title" data-i18n="service.ml.title">Diffusion Modeling</h4>
 
-                <p class="service-item-text" data-i18n="service.ml.desc">
-                  Developed diffusion-based image-to-image reconstruction pipelines for NASA HiRISE cross-modal remote sensing
-                  tasks. Compared DDPM and FM approaches and analysed different gradient guidance methods. Recovered visible-band
-                  imagery from degraded infrared inputs to support downstream scientific analysis and sensor-degradation scenarios.
-                </p>
+                <p class="service-item-text" data-i18n="service.ml.desc">For HiPredict, I compared denoising diffusion models and flow matching for reconstructing the missing RED4 channel in HiRISE images of Mars. I also tested how different guidance strategies affected the reconstruction.</p>
               </div>
 
             </li>
@@ -738,6 +751,16 @@
         <section class="timeline">
 
           <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                <span data-i18n="robo.title">RoboRookie · Hidden-state search in dual-arm manipulation</span>
+                <a class="timeline-jump-link" href="https://arxiv.org/abs/2612.26252" data-i18n="robo.paper">Paper</a>
+                <a class="timeline-jump-link" href="https://github.com/Elvin-yk/RoboRookie" data-i18n="robo.code">GitHub</a>
+              </h4>
+              <span data-i18n="robo.meta">Dec 2026 · arXiv preprint</span>
+              <p class="timeline-text" data-i18n="robo.desc">Agents control two robot arms to search drawers, unpack boxes and inspect objects. We compare RGB, RGB-D and Oracle observations to study how depth, object poses and target counts affect search and stopping decisions.</p>
+            </li>
+
 <!-- POMDP_RESUME:START -->
 <li class="timeline-item">
 
@@ -758,20 +781,15 @@
             <li class="timeline-item">
 
               <h4 class="h4 timeline-item-title">
-                <span data-i18n="project.hirise.title">HiRISE NASA Mars Remote Sensing Cross-Modal Reconstruction</span>
+                <span data-i18n="project.hirise.title">HiPredict · Reconstructing the missing HiRISE RED4 channel</span>
                 <a class="timeline-jump-link" href="./projects/hirise-mars-reconstruction.html" data-i18n="project.jump">【跳转->】</a>
               </h4>
 
-              <span>Apr 2026 — Present</span>
+              <span data-i18n="project.hirise.meta">Apr 2026 — Jun 2026 · Submitted to LPSC</span>
 
-              <p class="timeline-text" data-i18n="project.hirise.desc1">
-                Tech stack: PyTorch, Flow Matching, U-Net, DDPM, HiRISE Dataset.
-              </p>
+              <p class="timeline-text" data-i18n="project.hirise.desc1">PyTorch · U-Net · DDPM · Flow Matching</p>
 
-              <p class="timeline-text" data-i18n="project.hirise.desc2">
-                Trained a diffusion-based image-to-image model for NASA Mars orbital scenarios to reconstruct visible-band images
-                from IR-channel inputs when visible camera signals are degraded, supporting downstream scientific surface analysis.
-              </p>
+              <p class="timeline-text" data-i18n="project.hirise.desc2">I trained image reconstruction models to estimate missing RED4 data from other HiRISE channels after a detector on NASA’s Mars Reconnaissance Orbiter partially failed.</p>
 
             </li>
 
@@ -1448,7 +1466,7 @@
   <!--
     - custom js link
   -->
-  <script src="./assets/js/script.js?v=projects-education-split"></script>
+  <script src="./assets/js/script.js?v=roborookie"></script>
 
   <!--
     - ionicon link
