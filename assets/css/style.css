@@ -2219,6 +2219,8 @@ article:not(.study-shell):not(.project-shell){
 .service-item{border-radius:16px}
 .service-item-text{font-weight:var(--fw-400);font-size:14.5px;line-height:1.72}
 .timeline{margin-bottom:42px}
+.timeline:last-of-type{margin-bottom:0}
+.pomdp-feature + .timeline{margin-top:42px}
 .timeline .title-wrapper{margin-bottom:26px}
 .timeline-list{margin-left:36px}
 .timeline-item:not(:last-child){margin-bottom:24px}

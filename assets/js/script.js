@@ -18,15 +18,6 @@ const i18n = {
     'about.title': 'About me',
     'about.p1': 'I am a research assistant at MINT, Shanghai Jiao Tong University. I graduated from Imperial College London with Distinction in the MSc in Applied Computational Science and Engineering.',
     'about.p2': 'I study how robots use past observations to track progress and decide when to stop searching. My earlier work includes reconstructing Mars imagery with HiPredict, improving tool use in Qwen, and studying visual reasoning. I’m also interested in model alignment, scalable training and real-world deployment.',
-    'about.servicesTitle': "What I'm doing",
-  'service.software.title': 'AI Agent Development',
-  'service.software.desc': 'Designed and implemented multi-step Deep Research agents using LangGraph and DeerFlow to automate technical intelligence synthesis across GitHub, Hugging Face, and arXiv. Built ReAct and Plan–Execute–Verify workflows with schema-constrained outputs to improve execution reliability, research throughput, and final report consistency.',
-    'service.llm.title': 'Large Language Models',
-    'service.llm.desc': 'Experienced in parameter-efficient fine-tuning and LLM optimization, including LoRA, QLoRA, GRPO, DAPO, and GSPO. Worked on adapting large language models for domain-specific tasks with a focus on training efficiency, controllable outputs, and performance optimization.',
-  'service.ml.title': 'Diffusion Modeling',
-    'service.ml.desc': 'For HiPredict, I compared denoising diffusion models and flow matching for reconstructing the missing RED4 channel in HiRISE images of Mars. I also tested how different guidance strategies affected the reconstruction.',
-    'service.cv.title': 'Computer Vision & Multimodal AI',
-    'service.cv.desc': 'Specialized in object detection, image classification, visual question answering, and diffusion-based image reconstruction. Implemented and adapted state-of-the-art architectures including YOLO, CLIP, SigLIP, and multimodal generative models for vision-language and image generation tasks.',
     'resume.education': 'Education',
     'edu.imperial.title': 'Imperial College London',
     'edu.imperial.desc': 'MSc in Applied Computational Science and Engineering, awarded with Distinction',
@@ -78,12 +69,7 @@ const i18n = {
     'project.clevr.desc3': 'Achieved 97.4% accuracy on CLEVR test set, and designed a MAC_DTL_Specific variant with step-specific parameters in the Control Unit that kept performance degradation under 0.1% as reasoning depth increased.',
     'resume.competition': 'Competition Experience',
     'comp.bmo.title': 'British Mathematical Olympiad (BMO) Round Two',
-    'comp.bmo.desc': 'Competed in UK national-level mathematics competition and advanced to Round Two.',
-    'skills.title': 'My skills',
-    'skills.s1': 'Python / AI Engineering',
-    'skills.s2': 'Multimodal & Computer Vision',
-    'skills.s3': 'LLM Fine-tuning / RLHF / Agent Systems',
-    'skills.s4': 'Java / C++ / SQL / Docker / Git / Linux'
+    'comp.bmo.desc': 'Competed in UK national-level mathematics competition and advanced to Round Two.'
   },
   zh: {
     'document.title': '丁颂洋 | 个人主页',
@@ -99,15 +85,6 @@ const i18n = {
     'about.title': '关于我',
     'about.p1': '我现任上海交通大学 MINT 实验室研究助理，毕业于帝国理工学院应用计算科学与工程硕士项目，获 Distinction。',
     'about.p2': '我研究机器人如何利用过去的观察判断任务进度，以及何时可以停止搜索。此前的工作包括用 HiPredict 重建火星遥感图像、优化 Qwen 的工具调用，以及研究视觉推理。我也关注模型对齐、大规模训练和实际部署。',
-    'about.servicesTitle': '我在做什么',
-  'service.software.title': 'AI 智能体开发',
-  'service.software.desc': '使用 LangGraph 与 DeerFlow 设计并实现多步 Deep Research 智能体，自动化整合 GitHub、Hugging Face 与 arXiv 上的技术情报。构建 ReAct 与 Plan–Execute–Verify 工作流，并通过 schema 约束输出提升执行可靠性、研究吞吐量与最终报告一致性。',
-    'service.llm.title': '大语言模型',
-    'service.llm.desc': '具备参数高效微调与 LLM 优化经验，包括 LoRA、QLoRA、GRPO、DAPO 和 GSPO。曾针对特定领域任务适配大语言模型，重点关注训练效率、可控输出与性能优化。',
-  'service.ml.title': '扩散模型',
-    'service.ml.desc': '在 HiPredict 项目中，我比较了去噪扩散模型与流匹配方法在重建火星 HiRISE 影像缺失的 RED4 通道时的表现，并分析了不同引导策略对重建效果的影响。',
-    'service.cv.title': '计算机视觉与多模态 AI',
-    'service.cv.desc': '专注目标检测、图像分类、视觉问答与基于扩散模型的图像重建。实现并适配 YOLO、CLIP、SigLIP 等先进架构，以及面向视觉语言和图像生成任务的多模态生成模型。',
     'resume.education': '教育背景',
     'edu.imperial.title': '帝国理工学院（Imperial College London）',
     'edu.imperial.desc': '应用计算科学与工程硕士，获 Distinction',
@@ -159,12 +136,7 @@ const i18n = {
     'project.clevr.desc3': 'CLEVR 测试集准确率达到 97.4%，并通过 MAC_DTL_Specific 变体在推理复杂度提升时将性能退化控制在 0.1% 以内。',
     'resume.competition': '竞赛经历',
     'comp.bmo.title': '英国国家数学奥林匹克（BMO）Round Two',
-    'comp.bmo.desc': '参加英国国家级数学竞赛并晋级第二轮。',
-    'skills.title': '技能',
-    'skills.s1': 'Python / AI 工程',
-    'skills.s2': '多模态与计算机视觉',
-    'skills.s3': 'LLM 微调 / RLHF / Agent 系统',
-    'skills.s4': 'Java / C++ / SQL / Docker / Git / Linux'
+    'comp.bmo.desc': '参加英国国家级数学竞赛并晋级第二轮。'
   }
 };
 
