@@ -41,7 +41,6 @@ const i18n = {
     'resume.work': 'Work Experience',
     'work.mint.title': 'Research Assistant · MINT, Shanghai Jiao Tong University',
     'work.mint.current': 'Current',
-    'work.mint.link': 'MINT Lab',
     'work.saia.title': 'Shanghai Artificial Intelligence Industry Association - Summer Internship',
     'work.saia.desc1': 'Tech stack: DeerFlow, ReAct, Pydantic, FAISS, RAG, OpenAI API.',
     'work.saia.desc2': 'Built a multi-step Deep Research Agent with a ReAct-style tool-calling loop to automatically gather and synthesize open-source/project intelligence from GitHub, HuggingFace, and ArXiv.',
@@ -57,6 +56,8 @@ const i18n = {
   'work.waic.desc1': 'Led a team of five members to support international journalists with conference communication and inquiries, developing strong leadership and task coordination skills.',
     'resume.projects': 'Project Experience',
     'project.hirise.meta': 'Apr 2026 — Jun 2026 · Submitted to LPSC',
+    'robo.venue': 'arXiv Preprint',
+    'robo.date': 'Dec 2026',
     'robo.meta': 'Dec 2026 · arXiv preprint',
     'robo.lede': 'A robot pulls two cans from a box of packing foam. How does it know whether a third is still buried? In five simulated household tasks, we test whether multimodal agents can find every hidden object and decide when to stop, even when there was nothing to find.',
     'robo.paper': 'Paper',
@@ -121,7 +122,6 @@ const i18n = {
     'resume.work': '工作经历',
     'work.mint.title': '上海交通大学 MINT 实验室 · 研究助理',
     'work.mint.current': '至今',
-    'work.mint.link': 'MINT 实验室官网',
     'work.saia.title': '上海市人工智能行业协会 - 算法工程实习生',
     'work.saia.desc1': '技术栈：DeerFlow、ReAct、Pydantic、FAISS、RAG、OpenAI API。',
     'work.saia.desc2': '基于 ReAct 工具调用循环构建多步 Deep Research Agent，自动抓取并整合 GitHub、HuggingFace、ArXiv 的项目与论文信息。',
@@ -137,6 +137,8 @@ const i18n = {
   'work.waic.desc1': '带领 5 人小组协助国际媒体与大会沟通并处理咨询，提升了任务管理与团队领导能力。',
     'resume.projects': '项目经历',
     'project.hirise.meta': '2026 年 4 月 — 6 月 · 已投稿 LPSC',
+    'robo.venue': 'arXiv 预印本',
+    'robo.date': '2026 年 12 月',
     'robo.meta': '2026 年 12 月 · arXiv 预印本',
     'robo.lede': '机器人从泡沫填充的纸箱里取出两个罐头后，怎么判断下面还有没有第三罐？我们设计了五项模拟家务任务，测试多模态智能体能否找全被遮挡的物品，并自主判断何时停止搜索。有些场景里，目标从一开始就不存在。',
     'robo.paper': '论文',
@@ -416,6 +418,8 @@ const cachedLang = localStorage.getItem('homepage-lang') || 'en';
 
 /* POMDP_I18N:START */
 Object.assign(i18n.en, {
+  'pomdp.badge': 'Benchmark',
+  'pomdp.domain': 'Embodied AI · Progress Reward Models',
   'pomdp.title': 'POMDP-Bench: progress rewards read from history, not just the frame',
   'pomdp.lede': 'A 53-task, 2,209-trajectory benchmark for progress reward models in robot manipulation. It tests whether a model can use interaction history to recover stage, failure, and recovery from frames that look almost identical to the start.',
   'pomdp.stat1': 'tasks',
@@ -430,6 +434,8 @@ Object.assign(i18n.en, {
 });
 
 Object.assign(i18n.zh, {
+  'pomdp.badge': '研究基准',
+  'pomdp.domain': '具身智能 · 进度奖励模型',
   'pomdp.title': 'POMDP-Bench：从操作历史而不只是画面读取进度',
   'pomdp.lede': '面向机器人操作进度奖励模型的 53 项任务、2,209 条轨迹基准，考查模型能否利用操作历史，从几乎与起点相同的画面中还原阶段、失败与恢复。',
   'pomdp.stat1': '项任务',

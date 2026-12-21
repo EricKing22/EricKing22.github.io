@@ -15,7 +15,7 @@
   <!--
     - custom css link
   -->
-  <link rel="stylesheet" href="./assets/css/style.css?v=roborookie">
+  <link rel="stylesheet" href="./assets/css/style.css?v=20261221">
 
   <!--
     - google font link
@@ -196,6 +196,11 @@
 
         </ul>
 
+        <div class="lang-switcher" role="group" aria-label="language switcher">
+          <button class="lang-btn active" type="button" data-lang-btn data-lang="en">EN</button>
+          <button class="lang-btn" type="button" data-lang-btn data-lang="zh">中文</button>
+        </div>
+
       </nav>
 
       <!--
@@ -220,29 +225,48 @@
         -->
 
 
-        <section class="pomdp-feature" id="roborookie">
-          <p class="study-eyebrow" data-i18n="robo.meta">Dec 2026 · arXiv preprint</p>
-          <h3 class="pomdp-feature__title" lang="en">RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks</h3>
+        <section class="pomdp-feature paper-card" id="roborookie">
+          <div class="paper-card__header">
+            <span class="paper-badge" data-i18n="robo.venue">arXiv Preprint</span>
+            <span class="paper-date" data-i18n="robo.date">Dec 2026</span>
+          </div>
+          <h3 class="pomdp-feature__title paper-card__title" lang="en">RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks</h3>
           <p class="paper-authors">Kai&nbsp;Ye, <strong>Songyang Ding</strong>, Hongru&nbsp;Zhang, Zewei&nbsp;Ye, Chengyang&nbsp;Dong, Kai&nbsp;Wang, Yanzhi&nbsp;Hua, Songyuan&nbsp;Wu, Jihai&nbsp;Xu, Jie&nbsp;Zhao, Bo&nbsp;Zhao</p>
           <p class="pomdp-feature__body" data-i18n="robo.lede">A robot pulls two cans from a box of packing foam. How does it know whether a third is still buried? In five simulated household tasks, we test whether multimodal agents can find every hidden object and decide when to stop, even when there was nothing to find.</p>
-          <div class="paper-links">
-            <a class="pomdp-cta" href="https://arxiv.org/abs/2612.26252">arXiv:2612.26252</a>
-            <a class="pomdp-cta pomdp-cta--ghost" href="https://arxiv.org/pdf/2612.26252">PDF</a>
-            <a class="pomdp-cta pomdp-cta--ghost" href="https://github.com/Elvin-yk/RoboRookie" data-i18n="robo.code">GitHub</a>
-          </div>
-          <figure class="pomdp-figure">
-            <a href="./assets/images/roborookie-tasks.png">
+          <figure class="paper-figure">
+            <a class="paper-figure__frame" href="./assets/images/roborookie-tasks.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size RoboRookie tasks overview">
               <img src="./assets/images/roborookie-tasks.png" width="1030" height="355" alt="RoboRookie tasks before and after searching drawers, a tray, a parcel, a fruit basket and cat litter">
             </a>
-            <figcaption>
-              <a href="https://arxiv.org/html/2612.26252v2#S1.F1">RoboRookie, Fig. 1</a> · Ye et al. (2026) ·
-              <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
-            </figcaption>
           </figure>
+          <div class="paper-card__footer">
+            <div class="paper-links">
+              <a class="paper-btn paper-btn--primary" href="https://arxiv.org/abs/2612.26252" target="_blank" rel="noopener noreferrer">
+                <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+                <span>arXiv:2612.26252</span>
+              </a>
+              <a class="paper-btn" href="https://arxiv.org/pdf/2612.26252" target="_blank" rel="noopener noreferrer">
+                <ion-icon name="reader-outline" aria-hidden="true"></ion-icon>
+                <span>PDF</span>
+              </a>
+              <a class="paper-btn" href="https://github.com/Elvin-yk/RoboRookie" target="_blank" rel="noopener noreferrer">
+                <ion-icon name="logo-github" aria-hidden="true"></ion-icon>
+                <span data-i18n="robo.code">GitHub</span>
+              </a>
+            </div>
+            <p class="paper-credit">
+              <a href="https://arxiv.org/html/2612.26252v2#S1.F1" target="_blank" rel="noopener noreferrer">Fig. 1</a> · Ye et al. (2026) ·
+              <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
+            </p>
+          </div>
         </section>
 
 <!-- POMDP_ABOUT:START -->
 <section class="pomdp-feature" id="pomdp-bench">
+
+  <div class="paper-card__header">
+    <span class="paper-badge paper-badge--neutral" data-i18n="pomdp.badge">Benchmark</span>
+    <span class="paper-date" data-i18n="pomdp.domain">Embodied AI · Progress Reward Models</span>
+  </div>
 
   <h3 class="pomdp-feature__title" data-i18n="pomdp.title">POMDP-Bench: progress rewards read from history, not just the frame</h3>
 
@@ -250,17 +274,19 @@
 
   <div class="pomdp-feature__grid">
     <figure class="pomdp-figure">
-      <img src="./assets/images/pomdp-failure-recovery.png" alt="Failure and recovery trajectories in POMDP-Bench" loading="lazy">
+      <div class="pomdp-figure__frame">
+        <img src="./assets/images/pomdp-failure-recovery.png" alt="Failure and recovery trajectories in POMDP-Bench" loading="lazy">
+      </div>
       <figcaption data-i18n="pomdp.caption">Progress along one failure-and-recovery trajectory: the curve drops when the attempt fails and climbs again as the robot recovers.</figcaption>
     </figure>
 
-    <div>
+    <div class="pomdp-feature__side">
       <div class="pomdp-stats">
         <div class="pomdp-stat"><b>53</b><span data-i18n="pomdp.stat1">tasks</span></div>
         <div class="pomdp-stat"><b>2,209</b><span data-i18n="pomdp.stat2">trajectories</span></div>
         <div class="pomdp-stat"><b>0.981</b><span data-i18n="pomdp.stat3">FoREST Spearman correlation on ten failure-and-recovery trajectories</span></div>
       </div>
-      <a class="pomdp-cta" href="./projects/pomdp-bench.html" data-i18n="pomdp.cta">Read the full study &rarr;</a>
+      <a class="paper-btn paper-btn--primary" href="./projects/pomdp-bench.html" data-i18n="pomdp.cta">Read the full study &rarr;</a>
     </div>
   </div>
 </section>
@@ -357,7 +383,6 @@
             <li class="timeline-item">
               <h4 class="h4 timeline-item-title" data-i18n="work.mint.title">Research Assistant · MINT, Shanghai Jiao Tong University</h4>
               <span data-i18n="work.mint.current">Current</span>
-              <a class="timeline-jump-link" href="https://mint-sjtu.github.io/" data-i18n="work.mint.link">MINT Lab</a>
             </li>
 
             <li class="timeline-item">
@@ -460,10 +485,7 @@
               <span>June 2021 -July 2021</span>
 
               <p class="timeline-text" data-i18n="work.waic.desc1">
-                Led a small group of 5 members that helped international journalists
-                 communicate with the conference and answered queries.
-                  Developed task management abilities and leadership skills.
-                exceptur.
+                Led a team of five members to support international journalists with conference communication and inquiries, developing strong leadership and task coordination skills.
               </p>
 
             </li>
@@ -1436,11 +1458,6 @@
 
     </div>
 
-    <div class="lang-switcher" role="group" aria-label="language switcher">
-      <button class="lang-btn active" type="button" data-lang-btn data-lang="en">EN</button>
-      <button class="lang-btn" type="button" data-lang-btn data-lang="zh">中文</button>
-    </div>
-
     <div class="wechat-modal" data-wechat-modal aria-hidden="true" hidden>
       <button class="wechat-modal__overlay" type="button" aria-label="Close WeChat QR code" data-wechat-close></button>
       <section class="wechat-modal__card" role="dialog" aria-modal="true" aria-labelledby="wechat-modal-title">
@@ -1466,7 +1483,7 @@
   <!--
     - custom js link
   -->
-  <script src="./assets/js/script.js?v=roborookie"></script>
+  <script src="./assets/js/script.js?v=20261221"></script>
 
   <!--
     - ionicon link
