@@ -15,7 +15,7 @@
   <!--
     - custom css link
   -->
-  <link rel="stylesheet" href="./assets/css/style.css?v=20261221b">
+  <link rel="stylesheet" href="./assets/css/style.css?v=20261225a">
 
   <!--
     - google font link
@@ -216,7 +216,7 @@
         <section class="about-text">
           <p data-i18n="about.p1">I am a research assistant at MINT, Shanghai Jiao Tong University. I graduated from Imperial College London with Distinction in the MSc in Applied Computational Science and Engineering.</p>
 
-          <p data-i18n="about.p2">I study how robots use past observations to track progress and decide when to stop searching. My earlier work includes reconstructing Mars imagery with HiPredict, improving tool use in Qwen, and studying visual reasoning. I’m also interested in model alignment, scalable training and real-world deployment.</p>
+          <p data-i18n="about.p2">I work on local full-duplex desktop agents (MySky) and embodied AI—studying how agents act in real time while listening, and how robots use past observations to track progress and decide when to stop searching. My earlier work includes reconstructing Mars imagery with HiPredict, improving tool use in Qwen, and studying visual reasoning. I’m also interested in model alignment, scalable training and real-world deployment.</p>
         </section>
 
 
@@ -224,6 +224,41 @@
           - service
         -->
 
+
+        <section class="pomdp-feature paper-card" id="mysky">
+          <div class="paper-card__header">
+            <span class="paper-badge" data-i18n="mysky.badge">Open-Source Project</span>
+            <span class="paper-date" data-i18n="mysky.date">Dec 2026 · MINT, SJTU</span>
+          </div>
+          <h3 class="pomdp-feature__title paper-card__title" data-i18n="mysky.title">MySky: An Adapted 9B Local Full-Duplex Desktop Agent</h3>
+          <p class="pomdp-feature__body" data-i18n="mysky.lede">MySky adapts an open-source 9B vision backbone into a locally deployable full-duplex desktop agent over a single persistent WebSocket. Running on standard vLLM with on-device ASR and 1-line atomic actions (~350 ms/step), it supports Act-While-Speaking (+3.92s early mid-task barge-in) and local SafetyGuard with zero cloud upload.</p>
+          <figure class="paper-figure">
+            <a class="paper-figure__frame paper-figure__frame--flush" href="./assets/images/mysky-architecture.svg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size MySky system architecture">
+              <img src="./assets/images/mysky-architecture.svg" width="1200" height="356" alt="MySky single persistent WebSocket closed-loop local architecture">
+            </a>
+          </figure>
+          <div class="paper-card__footer">
+            <div class="paper-links">
+              <a class="paper-btn paper-btn--primary" href="https://mint-sjtu.github.io/MySky/" target="_blank" rel="noopener noreferrer">
+                <ion-icon name="globe-outline" aria-hidden="true"></ion-icon>
+                <span data-i18n="mysky.page">Project Page</span>
+              </a>
+              <a class="paper-btn" href="https://github.com/MINT-SJTU/MySky" target="_blank" rel="noopener noreferrer">
+                <ion-icon name="logo-github" aria-hidden="true"></ion-icon>
+                <span data-i18n="mysky.code">GitHub</span>
+              </a>
+              <a class="paper-btn" href="https://huggingface.co/collections/syding9/mysky-6b2a9ead38ca2fa26bff670f" target="_blank" rel="noopener noreferrer">
+                <ion-icon name="cube-outline" aria-hidden="true"></ion-icon>
+                <span data-i18n="mysky.models">Hugging Face</span>
+              </a>
+            </div>
+            <p class="paper-credit">
+              <a href="https://huggingface.co/syding9/MySky-9B-v2" target="_blank" rel="noopener noreferrer">MySky-9B-v2</a> ·
+              <span data-i18n="mysky.credit">0 B cloud upload</span> ·
+              <a href="https://github.com/MINT-SJTU/MySky/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT</a>
+            </p>
+          </div>
+        </section>
 
         <section class="pomdp-feature paper-card" id="roborookie">
           <div class="paper-card__header">
@@ -634,6 +669,18 @@
         <section class="timeline">
 
           <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                <span data-i18n="mysky.projectTitle">MySky · Adapted 9B local full-duplex desktop agent</span>
+                <a class="timeline-jump-link" href="https://mint-sjtu.github.io/MySky/" target="_blank" rel="noopener noreferrer" data-i18n="mysky.page">Project Page</a>
+                <a class="timeline-jump-link" href="https://github.com/MINT-SJTU/MySky" target="_blank" rel="noopener noreferrer" data-i18n="mysky.code">GitHub</a>
+                <a class="timeline-jump-link" href="https://huggingface.co/collections/syding9/mysky-6b2a9ead38ca2fa26bff670f" target="_blank" rel="noopener noreferrer" data-i18n="mysky.models">Hugging Face</a>
+              </h4>
+              <span data-i18n="mysky.meta">Dec 2026 · Open-source project · MIT License</span>
+              <p class="timeline-text" data-i18n="mysky.stack">vLLM · Persistent WebSocket · On-device FireRedASR2-CTC · Electron · Local SafetyGuard</p>
+              <p class="timeline-text" data-i18n="mysky.desc">Post-trained a 9B vision backbone (MySky-9B-v2) on 28K+ trajectories (1,600+ long-horizon tasks) for native full-duplex desktop control and 1-line atomic actions (~350 ms/step). Ships with Act-While-Speaking speculative execution (+3.92s early mid-task barge-in), macOS independent green-cursor clicking, and local SafetyGuard with 0 B cloud upload.</p>
+            </li>
+
             <li class="timeline-item">
               <h4 class="h4 timeline-item-title">
                 <span data-i18n="robo.title">RoboRookie · Hidden-state search in dual-arm manipulation</span>
@@ -1344,7 +1391,7 @@
   <!--
     - custom js link
   -->
-  <script src="./assets/js/script.js?v=20261221b"></script>
+  <script src="./assets/js/script.js?v=20261225a"></script>
 
   <!--
     - ionicon link
